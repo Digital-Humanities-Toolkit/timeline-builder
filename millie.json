@@ -1,8 +1,8 @@
 {
 	"title": {
 		"media": {
-			"url": "https://www.redcarpet-fashionawards.com/category/blog/blog-celebrities/millie-bobby-brown",
-			"caption": "Red carpet photo of Millie Bobby Brown for the promotion of Stranger Things"
+			"url": "https://redcarpet-fashionawards.com",
+			"caption": "Red carpet photo of Millie Bobby Brown"
 		},
 		"text": {
 			"headline": "Millie Bobby Brown <br/> 2004 - 2022",
@@ -12,8 +12,9 @@
 	"events": [
 		{
 			"media": {
-				"url": "https://www.pinterest.com/theartistms/child-millie",
+				"url": "https://pinimg.com",
 				"caption": "Childhood photo of Millie Bobby Brown"
+			},
 			"start_date": {
 				"month": "2",
 				"day": "19",
@@ -26,7 +27,7 @@
 		},
 		{
 			"media": {
-				"url": "https://abc.com/news/5024b8ed-68c3-4e21-a749-d8301eb07841/category/1138628",
+				"url": "https://edgedatg.com",
 				"caption": "Snippet from Once Upon a Time in Wonderland."
 			},
 			"start_date": {
@@ -39,7 +40,7 @@
 		},
 		{
 			"media": {
-				"url": "https://www.indiewire.com/features/general/review-intruders-season-1-episode-2-and-here-you-must-listen-starts-putting-the-pieces-together-22646",
+				"url": "https://indiewire.com",
 				"caption": "Still from Intruders"
 			},
 			"start_date": {
@@ -52,8 +53,8 @@
 		},
 		{
 			"media": {
-				"url": "https://www.teenvogue.com/story/stranger-things-cast-premiere-looks-through-the-years-photos",
-				"caption": "Still of Eleven from Stranger Things Season 1"
+				"url": "https://teenvogue.com",
+				"caption": "Millie Bobby Brown at Stranger Things premieres"
 			},
 			"start_date": {
 				"year": "2016"
@@ -65,7 +66,7 @@
 		},
 		{
 			"media": {
-				"url": "https://www.teenvogue.com/story/millie-bobby-brown-sag-awards-red-gown",
+				"url": "https://teenvogue.com",
 				"caption": "Photo of Millie Bobby Brown from the 2017 SAG Awards"
 			},
 			"start_date": {
@@ -93,7 +94,7 @@
 		},
 		{
 			"media": {
-				"url": "https://www.montevideo.com.uy/Archivo/Millie-Bobby-Brown-es-la-nueva-embajadora-de-buena-voluntad-de-Unicef-uc702370",
+				"url": "https://montevideo.com.uy",
 				"caption": "Photo from her UNICEF appointment announcement."
 			},
 			"start_date": {
