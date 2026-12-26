@@ -1,0 +1,161 @@
+{
+	"title": {
+		"media": {
+			"url": "https://redcarpet-fashionawards.com",
+			"caption": "Red carpet photo of Millie Bobby Brown"
+		},
+		"text": {
+			"headline": "Millie Bobby Brown <br/> 2004 - 2022",
+			"text": "<p>British actress, producer, author, and entrepreneur who rose to global fame as Eleven in Stranger Things before leading major film franchises and launching her own beauty brand.</p>"
+		}
+	},
+	"events": [
+		{
+			"media": {
+				"url": "https://pinimg.com",
+				"caption": "Childhood photo of Millie Bobby Brown"
+			},
+			"start_date": {
+				"month": "2",
+				"day": "19",
+				"year": "2004"
+			},
+			"text": {
+				"headline": "Born in Marbella, Spain",
+				"text": "<p>Born Millie Bonnie Brown to British parents Kelly and Robert Brown, later moving to Bournemouth, England, and then Orlando, Florida.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://edgedatg.com",
+				"caption": "Snippet from Once Upon a Time in Wonderland."
+			},
+			"start_date": {
+				"year": "2013"
+			},
+			"text": {
+				"headline": "Television Acting Debut",
+				"text": "Made her screen debut at age nine playing Young Alice in the ABC fantasy series Once Upon a Time in Wonderland."
+			}
+		},
+		{
+			"media": {
+				"url": "https://indiewire.com",
+				"caption": "Still from Intruders"
+			},
+			"start_date": {
+				"year": "2014"
+			},
+			"text": {
+				"headline": "First Series Regular Role",
+				"text": "Starred as Madison O'Donnell in the BBC America drama-thriller Intruders and began booking guest spots on NCIS, Modern Family, and Grey's Anatomy."
+			}
+		},
+		{
+			"media": {
+				"url": "https://teenvogue.com",
+				"caption": "Millie Bobby Brown at Stranger Things premieres"
+			},
+			"start_date": {
+				"year": "2016"
+			},
+			"text": {
+				"headline": "Breakthrough as Eleven",
+				"text": "Rose to international stardom portraying Eleven in the Netflix sci-fi series Stranger Things, launching a run that spanned through 2025."
+			}
+		},
+		{
+			"media": {
+				"url": "https://teenvogue.com",
+				"caption": "Photo of Millie Bobby Brown from the 2017 SAG Awards"
+			},
+			"start_date": {
+				"year": "2017"
+			},
+			"text": {
+				"headline": "First Major Award Wins and Emmy Nod",
+				"text": "Won a Screen Actors Guild Award with the Stranger Things ensemble, took home the Saturn Award for Best Younger Actor, won an MTV Movie & TV Award, and earned her first Primetime Emmy nomination."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.pinterest.com/pin/millie-bobby-brown-in-dolce-gabbana-2018-time-100-gala-red-carpet-fashion-awards--98657048073140293/",
+				"caption": "Time 100 2018 feature photo of Millie Bobby Brown"
+			},
+			"start_date": {
+				"month": "4",
+				"day": "20",
+				"year": "2018"
+			},
+			"text": {
+				"headline": "Youngest Person on the Time 100",
+				"text": "Named one of Time magazine's 100 most influential people in the world at age 14, becoming the youngest person ever included on the list."
+			}
+		},
+		{
+			"media": {
+				"url": "https://montevideo.com.uy",
+				"caption": "Photo from her UNICEF appointment announcement."
+			},
+			"start_date": {
+				"year": "2018"
+			},
+			"text": {
+				"headline": "UNICEF Goodwill Ambassador",
+				"text": "Became the youngest person ever appointed as a UNICEF Goodwill Ambassador while also earning her second Primetime Emmy nomination for Stranger Things."
+			}
+		},
+		{
+			"media": {
+				"url": "https://beautymatter.com/articles/millie-bobby-brown-acquires-majority-stake-in-florence-by-mills",
+				"caption": "Florence by Mills launch photo"
+			},
+			"start_date": {
+				"year": "2019"
+			},
+			"text": {
+				"headline": "Film Debut and Florence by Mills",
+				"text": "Made her live-action feature film debut as Madison Russell in Godzilla: King of the Monsters and launched her clean beauty and skincare brand, Florence by Mills."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.imdb.com/title/tt7846844/",
+				"caption": "Official poster for Enola Holmes"
+			},
+			"start_date": {
+				"year": "2020"
+			},
+			"text": {
+				"headline": "Star and Producer of Enola Holmes",
+				"text": "Played the title role in Netflix's hit mystery film Enola Holmes and earned her first producer credit on the project."
+			}
+		},
+		{
+			"media": {
+				"url": "https://people.com/style/millie-bobby-brown-march-for-our-lives-shirt-kids-choice-awards/",
+				"caption": "2021 Kids' Choice Awards image of Millie Bobby Brown"
+			},
+			"start_date": {
+				"year": "2021"
+			},
+			"text": {
+				"headline": "Godzilla vs. Kong and Double Kids' Choice Win",
+				"text": "Reprised her role as Madison Russell in Godzilla vs. Kong and won both Favorite Female TV Star (Stranger Things) and Favorite Movie Actress (Enola Holmes) at the Nickelodeon Kids' Choice Awards."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.teenvogue.com/story/millie-bobby-brown-enola-holmes-2-premiere-look-see-photos",
+				"caption": "Enola Holmes 2 premiere photo"
+			},
+			"start_date": {
+				"year": "2022"
+			},
+			"text": {
+				"headline": "Enola Holmes 2 Record Payday",
+				"text": "Returned to star in and produce Enola Holmes 2, reportedly earning $10 million—a record salary for an actor under 20—and winning another Kids' Choice Award in 2023."
+			}
+		}
+	]
+}
